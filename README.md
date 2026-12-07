@@ -255,7 +255,19 @@ La carpeta de resultados se genera automáticamente al ejecutar el código.
 
 La inclusión de la base de datos en el repositorio público dependerá de la verificación de sus condiciones de uso y de que no contenga información personal o confidencial.
 
-## 13. Limitaciones
+## 13. Análisis
+
+El análisis estadístico realizado permitió estudiar la relación entre los niveles de insulina y diferentes variables antropométricas y clínicas mediante modelos de regresión lineal simple y múltiple, utilizando una muestra de 266 participantes.
+
+En la regresión lineal simple se identificó una asociación positiva y estadísticamente significativa entre el índice de masa corporal y los niveles de insulina (β = 1.18; p \< 0.001), con una capacidad explicativa del 35.79 %. Esto indica que, a medida que aumenta el IMC, también tienden a incrementarse los niveles de insulina.
+
+Posteriormente, mediante la regresión lineal múltiple, se incorporaron la circunferencia abdominal, la edad y la presión arterial sistólica. El modelo presentó un R² de 0.4273, explicando el 42.73 % de la variabilidad de la insulina. El IMC y la edad mostraron asociaciones estadísticamente significativas, mientras que la presión arterial sistólica no presentó una asociación significativa. La circunferencia abdominal mostró resultados significativos en el modelo convencional, pero no al aplicar errores estándar robustos, por lo que su contribución debe interpretarse con precaución.
+
+Las representaciones gráficas permitieron visualizar la tendencia positiva entre el IMC y la insulina, así como comparar los valores observados y predichos por el modelo múltiple. Asimismo, los gráficos de diagnóstico evidenciaron posibles desviaciones de los supuestos de normalidad y homocedasticidad, además de una observación influyente que requiere verificación.
+
+En conjunto, los resultados sugieren que el IMC constituye el indicador con la asociación más consistente con los niveles de insulina dentro de la muestra estudiada. Sin embargo, la capacidad explicativa moderada de los modelos y las limitaciones identificadas demuestran que existen otros factores que pueden intervenir en la regulación de la insulina. Por tanto, los hallazgos representan asociaciones estadísticas y no permiten establecer relaciones causales ni realizar diagnósticos individuales.
+
+## 14. Limitaciones
 
 - No se dispone de documentación suficiente sobre el origen original de la base de datos.
 - No se ha confirmado la población ni el procedimiento de recolección de los datos.
@@ -263,7 +275,7 @@ La inclusión de la base de datos en el repositorio público dependerá de la ve
 - Los gráficos de diagnóstico muestran posibles desviaciones de algunos supuestos de la regresión.
 - La interpretación clínica está limitada por la ausencia de información completa sobre las unidades y definiciones de las variables.
 
-## 14. Conclusiones
+## 15. Conclusiones
 
 Los resultados muestran una asociación positiva entre el índice de masa corporal y los niveles de insulina en el modelo de regresión simple.
 
@@ -271,7 +283,7 @@ En el modelo múltiple, el IMC y la circunferencia abdominal presentan asociacio
 
 El modelo múltiple presenta una mayor capacidad explicativa que el modelo simple según los valores de R² y R² ajustado. Sin embargo, se requiere complementar la evaluación de sus supuestos antes de considerar sus resultados plenamente validados.
 
-## 15. Herramientas utilizadas
+## 16. Herramientas utilizadas
 
 - Lenguaje de programación: R.
 - Entorno de desarrollo: RStudio.
