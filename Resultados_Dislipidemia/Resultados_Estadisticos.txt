@@ -1,0 +1,44 @@
+    
+Call:
+lm(formula = insulina ~ imc, data = datos_modelo)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-6.6773 -2.4593 -0.0122  1.6910  8.6326 
+
+Coefficients:
+             Estimate Std. Error t value Pr(>|t|)    
+(Intercept) -16.72701    2.49257  -6.711 1.18e-10 ***
+imc           1.18228    0.09746  12.131  < 2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 3.251 on 264 degrees of freedom
+Multiple R-squared:  0.3579,	Adjusted R-squared:  0.3555 
+F-statistic: 147.2 on 1 and 264 DF,  p-value: < 2.2e-16
+
+
+Call:
+lm(formula = insulina ~ imc + circunferencia + edad_a + PAS, 
+    data = datos_modelo)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-7.0760 -2.2389  0.0146  1.6262 10.3042 
+
+Coefficients:
+               Estimate Std. Error t value Pr(>|t|)    
+(Intercept)    -8.63010    8.33839  -1.035 0.301634    
+imc             1.08357    0.12158   8.912  < 2e-16 ***
+circunferencia  0.05623    0.01681   3.345 0.000943 ***
+edad_a         -0.22852    0.05599  -4.081 5.95e-05 ***
+PAS            -0.03348    0.07436  -0.450 0.652957    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 3.088 on 261 degrees of freedom
+Multiple R-squared:  0.4273,	Adjusted R-squared:  0.4186 
+F-statistic: 48.69 on 4 and 261 DF,  p-value: < 2.2e-16
+
+           imc circunferencia         edad_a            PAS 
+      1.725085       1.533931       1.123136       1.147474 
